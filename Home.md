@@ -11,13 +11,17 @@ So for getting started, make sure you are using a compatible version of Android 
 To set up your application to use data binding, add data binding to the class path of your build gradle file, right below "android".
 
 `dependencies {`
+
        `classpath "com.android.tools.build:gradle:1.2.3"`
+       
        `classpath "com.android.databinding:dataBinder:1.0-rc0"`
+
    `} `
 
 In each module you want to use data binding, apply the plugin right after android plugin
 
 `apply plugin: ‘com.android.application'`
+
 `apply plugin: 'com.android.databinding'`
 
 So, now you need to synchronize the project with gradle, so that it'll auto download the databinding plugin and will be ready to use it.
